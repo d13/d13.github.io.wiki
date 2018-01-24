@@ -5,6 +5,6 @@ If you're looking to delve into my psychosis... erm... my approach ... to creati
 ## Topics
 
 A few things I'll cover here include:
-- principles and outcomes
+- outcomes and principles
 - development and design techniques
 - technologies and tools
