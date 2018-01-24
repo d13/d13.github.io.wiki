@@ -5,3 +5,12 @@
 ## Webpack
 
 ## Other technologies
+
+- TypeScript
+- SASS
+- Git
+
+## Dev tools
+
+- Visual Studio Code
+- IntelliJ
