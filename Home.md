@@ -5,7 +5,7 @@ If you're looking to delve into my psychosis... erm... my approach ... to creati
 ## Topics
 
 A few things I'll cover here include:
-- project principles
+- product principles
 - development techniques
 - design techniques
 - technologies
