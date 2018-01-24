@@ -2,7 +2,7 @@ The primary goal of establishing outcomes and principles is to have a tool or ba
 
 ## Outcomes
 
-- Effective Holistic showcase of my skills
+- Effective and holistic showcase of my skills
 - The experience is memorable and engaging
 - A source of inspiration to others
 
