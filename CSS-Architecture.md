@@ -22,4 +22,25 @@ One spin I like to add to this is the state class. The purpose being to distingu
 
 ---
 
-The full convention being: `.namespace-block__element--modifier.is-state`
+## Example
+
+```
+<body class="t-home">
+    <header class=”c-header t-home__header”>
+        <div class=”c-header__brand”>Brand</div>
+        <nav class=”c-menu c-header__menu”>
+            <ul class=”c-menu__list”>
+                <li class=”c-menu__item”>
+                    <a class=”c-menu__link is--active” href="#">Link 1</a>
+                </li>
+                <li class=”c-menu__item”>
+                    <a class=”c-menu__link” href="#">Link 2</a>
+                </li>
+                [...]
+            </ul>
+        </nav>
+    </header>
+    <main class=”t-home__content”>[...]</main>
+    <footer class=”c-footer t-home__footer”>[...]</footer>
+</body>
+```
