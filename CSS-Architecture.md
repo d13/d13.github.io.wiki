@@ -14,11 +14,11 @@ I prefer BEM-style naming, but with some added syntax.
 - **Elements** represent children of blocks.
 - **Modifiers** represent variants to blocks and elements.
 
-One spin I like to add to this is the state class. The purpose being to distinguish state from design variants.
+A couple spins I like to add to this are **states** and **namespaces**:
 
 **States** represent stateful changes to blocks or elements with the convention: `.is--state`
 
-**Namespaces** are also added which will prefix class names for more clarity.
+**Namespaces** prefix classnames to give for more clarity to the type of pattern it represents.
 
 ---
 
