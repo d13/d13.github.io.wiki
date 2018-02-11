@@ -18,7 +18,7 @@ A couple spins I like to add to this are **states** and **namespaces**:
 
 **States** represent stateful changes to blocks or elements with the convention: `.is--state`
 
-**Namespaces** prefix classnames to give for more clarity to the type of pattern it represents: `.c-menu`
+**Namespaces** prefix classnames to give for more clarity to the type of pattern it represents: `.c-menu` is a type of component.
 
 ---
 
