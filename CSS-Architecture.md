@@ -2,7 +2,31 @@
 
 ## Patterns
 
-Styles and patterns are layered and loaded by scope, specificity and extensibility.
+Styles and patterns are layered and loaded by scope, specificity and extensibility:
+
+- Tools
+- Elements
+- Objects
+- Layouts
+- Components
+- Templates
+- Helpers
+
+### Types
+
+**Tools** are non-renderable parts like variables and mixins.
+
+**Elements** contain styles for raw, non-classed, element selectors to provide foundational typography, color, margins and padding as well as browser resets.
+
+**Objects** class-based patterns that represent atomic parts of the UI. As such, they can have modifiers, but they cannot be comprised of other objects or components.
+
+**Layouts** are also class-based patterns, but are strictly scoped to positioning other patterns and have no cosmetic styles.
+
+**Components** are also class-based patterns, but can be composed of other objects, layouts and components as well as having cosmetic styles.
+
+**Templates** are a similar to layout patterns in that they position patterns, but these also dictate content structure and contain cosmetic styles.
+
+**Helpers** are class-based utility styles that act as global modifiers and provides a single function to absolutely override all others, with each property specifying an “!important”.
 
 ## Naming
 
