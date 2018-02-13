@@ -40,7 +40,7 @@ I prefer BEM-style naming, but with some added syntax.
 
 A couple spins I like to add to this are **states** and **namespaces**:
 
-**States** are similar to modifiers, but only represent stateful changes to blocks or elements with the convention: `.is--state`. State classes in CSS selectors must always be attached to another class `.c-menu__item.is--active`. 
+**States** are similar to modifiers, but only represent stateful changes to blocks or elements with the convention: `.is--state`. State classes in CSS selectors must always be attached to another class `.c-menu__link.is--active`. 
 
 **Namespaces** prefix classnames to give for more clarity to the type of pattern it represents: `.c-menu` is a type of component.
 
