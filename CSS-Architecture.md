@@ -26,7 +26,7 @@ Styles and patterns are layered and loaded by scope, specificity and extensibili
 
 **Templates** are a similar to layout patterns in that they position patterns, but these also dictate content structure and contain cosmetic styles.
 
-**Helpers** are class-based utility styles that act as global modifiers and provides a single function to absolutely override all others, with each property specifying an “!important”.
+**Helpers** are class-based utility styles that act as global modifiers and provides a single function to absolutely override all others, with each property specifying an `!important`.
 
 ## Naming
 
