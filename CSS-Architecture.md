@@ -14,9 +14,9 @@ Styles and patterns are layered and loaded by scope, specificity and extensibili
 
 ### Types
 
-**Tools** are non-renderable parts like variables and mixins.
+**Tools** are non-renderable parts and artifacts like variables for colors, type, config as well as mixins.
 
-**Elements** contain styles for raw, non-classed, element selectors to provide foundational typography, color, margins and padding as well as browser resets.
+**Elements** contain styles for raw, non-classed, element selectors to apply foundational typography, color, margins and padding as well as normalizing cross-browser defaults.
 
 **Objects** class-based patterns that represent atomic parts of the UI. As such, they can have modifiers, but they cannot be comprised of other objects or components.
 
@@ -24,9 +24,9 @@ Styles and patterns are layered and loaded by scope, specificity and extensibili
 
 **Components** are also class-based patterns, but can be composed of other objects, layouts and components as well as having cosmetic styles.
 
-**Templates** are a similar to layout patterns in that they position patterns, but these also dictate content structure and contain cosmetic styles.
+**Templates** are a similar to layout patterns in that they position patterns, but these also dictate content structure and can contain more granular cosmetic styles. Think page parts.
 
-**Helpers** are class-based utility styles that act as global modifiers and provides a single function to absolutely override all others, with each property specifying an `!important`.
+**Helpers** are class-based utility styles that act as global modifiers and provides a single function to override all others. The only acceptable point to specify a property with an `!important` flag.
 
 ## Naming
 
@@ -38,11 +38,11 @@ I prefer BEM-style naming, but with some added syntax.
 - **Elements** represent children of blocks.
 - **Modifiers** represent variants to blocks and elements.
 
-A couple spins I like to add to this are **states** and **namespaces**:
+A couple spins I like to add to this are **states**, **namespaces**:
 
-**States** are similar to modifiers, but only represent stateful changes to blocks or elements with the convention: `.is-state`. State classes in CSS selectors must always be attached to another class `.c-menu__link.is-active`. 
+**States** are similar to modifiers, but only represent stateful changes to blocks or elements with the convention: `.is-state`. When using state classes in CSS selectors, they must always be attached to another class `.c-menu__link.is-active`. 
 
-**Namespaces** prefix classnames to give for more clarity to the type of pattern it represents: `.c-menu` is a type of component.
+**Namespaces** prefix blocks to give for more clarity to the type of pattern it represents: `.c-menu` is a type of component.
 
 ---
 
