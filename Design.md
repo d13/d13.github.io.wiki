@@ -1,8 +1,8 @@
 # Techniques & tools
 
-## Product design
+## Techniques 
 
-## Design system
+I approach design from a system-based perspective, in the same vein as atomic design. See the [CSS Architecture page](/d13/d13.github.io/wiki/CSS-Architecture) for a breakdown of these patterns.
 
 ## Design tools
 
