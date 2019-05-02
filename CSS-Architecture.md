@@ -24,7 +24,7 @@ Styles and patterns are layered and loaded by scope, specificity and extensibili
 
 **Components** are also class-based patterns, but can be composed of other objects, layouts and components as well as having cosmetic styles.
 
-**Templates** are a similar to layout patterns in that they position patterns, but these also dictate content structure and can contain more granular cosmetic styles. Think page parts.
+**Templates** are similar to layout patterns in that they position patterns, but these also dictate content structure and can contain more granular cosmetic styles. Think large page parts and page templates.
 
 **Helpers** are class-based utility styles that act as global modifiers and provides a single function to override all others. The only acceptable point to specify a property with an `!important` flag.
 
@@ -38,7 +38,7 @@ I prefer BEM-style naming, but with some added syntax.
 - **Elements** represent children of blocks.
 - **Modifiers** represent variants to blocks and elements.
 
-A couple spins I like to add to this are **states**, **namespaces**:
+A couple spins I like to add to this are **states** and **namespaces**:
 
 **States** are similar to modifiers, but only represent stateful changes to blocks or elements with the convention: `.is-state`. When using state classes in CSS selectors, they must always be attached to another class `.c-menu__link.is-active`. 
 
